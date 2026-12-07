@@ -16,7 +16,7 @@ $L = Join-Path $Dir "launcher.ps1"
 Invoke-WebRequest -Uri "https://raw.githubusercontent.com/$Repo/main/launcher.ps1" -OutFile $L -Headers @{ "User-Agent" = "MudiDokanInstaller" } -UseBasicParsing
 # Desktop ar Start Menu shortcut
 $ws = New-Object -ComObject WScript.Shell
-$targets = @([Environment]::GetFolderPath("Desktop"), (Join-Path ([Environment]::GetFolderPath("Programs")) ""))
+$targets = @([Environment]::GetFolderPath("Desktop"), [Environment]::GetFolderPath("Programs"))
 foreach ($t in $targets) {
     $s = $ws.CreateShortcut((Join-Path $t "Mudi Dokan.lnk"))
     $s.TargetPath = "powershell.exe"
