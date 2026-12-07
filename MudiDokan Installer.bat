@@ -7,7 +7,7 @@ exit /b
 #>
 # ---------- PowerShell ----------
 $ErrorActionPreference = "Stop"
-$Repo = "__REPO__"
+$Repo = "taufiqgfx-sketch/mudi-dokan"
 $Dir  = Join-Path $env:LOCALAPPDATA "MudiDokan"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 Write-Host "=== Mudi Dokan Simulator install hocche ===" -ForegroundColor Green

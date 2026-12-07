@@ -1,7 +1,7 @@
 # Mudi Dokan Simulator - launcher + auto-update
 # Prottek bar game kholar age GitHub theke notun version thakle nijei namiye ney.
 $ErrorActionPreference = "Stop"
-$Repo   = "__REPO__"
+$Repo   = "taufiqgfx-sketch/mudi-dokan"
 $Branch = "main"
 $Dir    = Join-Path $env:LOCALAPPDATA "MudiDokan"
 $Game   = Join-Path $Dir "game"
